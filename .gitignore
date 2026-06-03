@@ -57,4 +57,5 @@ celerybeat.pid
 dump.rdb
 
 # Docker
-*.pid
+*.pid.env
+backend/.env
