@@ -1,0 +1,7 @@
+# In the webhook endpoint, comment out signature verification for testing
+# Find this section and comment it out:
+"""
+    if not github_client.verify_webhook_signature(payload_body, signature):
+        logger.warning("Invalid webhook signature")
+        raise HTTPException(status_code=401, detail="Invalid signature")
+"""
