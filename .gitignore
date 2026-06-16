@@ -1,16 +1,23 @@
+# =========================
 # Python
+# =========================
 __pycache__/
 *.py[cod]
 *$py.class
 *.so
 .Python
-env/
+
+# Virtual Environments
 venv/
+env/
 ENV/
+.venv/
+
+# Build / Distribution
 build/
-develop-eggs/
 dist/
 downloads/
+develop-eggs/
 eggs/
 .eggs/
 lib/
@@ -23,41 +30,79 @@ wheels/
 .installed.cfg
 *.egg
 
-# Environment
+# =========================
+# Environment Variables
+# =========================
 .env
+**/.env
 .env.local
 .env.*.local
 
-# IDE
+# Keep example env file
+!.env.example
+
+# =========================
+# IDE / Editor
+# =========================
 .vscode/
 .idea/
 *.swp
 *.swo
 *~
 
+# =========================
 # Testing
+# =========================
 .pytest_cache/
 .coverage
+.coverage.*
 htmlcov/
 .tox/
+.mypy_cache/
+.pyre/
+.ruff_cache/
 
+# =========================
 # Logs
+# =========================
 *.log
 logs/
 
+# =========================
 # Database
+# =========================
 *.db
 *.sqlite
+*.sqlite3
 
+# =========================
+# Redis
+# =========================
+dump.rdb
+
+# =========================
 # Celery
+# =========================
 celerybeat-schedule
 celerybeat.pid
 
-# Redis
-dump.rdb
-
+# =========================
 # Docker
-*.pid.env
-backend/.env
-.env
-backend/.env
+# =========================
+*.pid
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Misc
+# =========================
+.cache/
